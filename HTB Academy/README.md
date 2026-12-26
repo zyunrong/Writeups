@@ -9,8 +9,12 @@ I am currently learning more about cybersecurity through HTB Academy, follow me 
 I used HTB Academy's web based Pwnbox (Parrot Linux) to complete the labs in the modules
 
 ## Writeup Links
-1. [Command Injections](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/Command%20Injections.md)
-2. [SQL Injection Fundamentals](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/SQL%20Injection%20Fundamentals.md)
-3. [Login Brute Forcing](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/Login%20Brute%20Forcing.md)
-4. [File Upload Attacks](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/File%20Upload%20Attacks.md)
-5. [Web Attacks](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/Web%20Attacks.md)
+1. CDSA
+   1. [Module Name](CDSA/Windows%20Event%20Logs%20&%20Finding%20Evil.md)
+2. CPTS
+   1. [Command Injections](CPTS/Command%20Injections.md)
+   2. [SQL Injection Fundamentals](CPTS/SQL%20Injection%20Fundamentals.md)
+   3. [Login Brute Forcing](CPTS/Login%20Brute%20Forcing.md)
+   4. [File Upload Attacks](CPTS/File%20Upload%20Attacks.md)
+   5. [Web Attacks](CPTS/Web%20Attacks.md)
+   6. [Web Fuzzing](CPTS/Web%20Fuzzing.md)
