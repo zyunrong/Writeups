@@ -10,7 +10,7 @@ I used HTB Academy's web based Pwnbox (Parrot Linux) to complete the labs in the
 
 ## Writeup Links
 1. CDSA
-   1. [Module Name](CDSA/Windows%20Event%20Logs%20&%20Finding%20Evil.md)
+   1. [Windows Event Logs & Finding Evil](CDSA/Windows%20Event%20Logs%20&%20Finding%20Evil.md)
 2. CPTS
    1. [Command Injections](CPTS/Command%20Injections.md)
    2. [SQL Injection Fundamentals](CPTS/SQL%20Injection%20Fundamentals.md)
