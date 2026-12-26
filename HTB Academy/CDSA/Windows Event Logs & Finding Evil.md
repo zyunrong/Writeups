@@ -1,6 +1,6 @@
 # File Upload Attacks Skills Assessment
-1. [Description]()
-2. [Walkthrough]()
+1. [Description](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#description)
+2. [Walkthrough](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#walkthrough)
 
 ## Description
 ```
