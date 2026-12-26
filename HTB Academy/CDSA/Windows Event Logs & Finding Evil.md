@@ -1,7 +1,12 @@
 # File Upload Attacks Skills Assessment
 1. [Description](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#description)
 2. [Walkthrough](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#walkthrough)
-
+   - [Q1](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#q1)
+   - [Q2](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#q2)
+   - [Q3](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#q3)
+   - [Q4](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#q4)
+   - [Q5](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#q5)
+   - [Q6](https://github.com/zyunrong/Writeups/blob/main/HTB%20Academy/CDSA/Windows%20Event%20Logs%20%26%20Finding%20Evil.md#q6)
 ## Description
 ```
 To keep you sharp, your SOC manager has assigned you the task of analyzing older attack logs and providing answers to specific questions.
